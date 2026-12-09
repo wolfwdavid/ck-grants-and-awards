@@ -1,0 +1,15 @@
+{
+	"slug": "grants-and-awards",
+	"name": "Grants and Awards",
+	"version": "1.0.0",
+	"blurb": "Grant, workshop and certification applications, mostly for Ana Not Ana music projects such as Deep Waters, with a portfolio and bio.",
+	"repo": "wolfwdavid/ck-grants-and-awards",
+	"live": "https://wolfwdavid.github.io/ck-grants-and-awards/",
+	"data": {
+		"kind": "collection",
+		"notes": 0,
+		"images": 0,
+		"documents": 0,
+		"media": 0
+	}
+}
